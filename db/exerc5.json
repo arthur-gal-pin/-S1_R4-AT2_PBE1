@@ -1,0 +1,154 @@
+{
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Smartphone Modelo X",
+      "valor": 2999.90
+    },
+    {
+      "id": 2,
+      "nome": "Notebook Ultra Fino",
+      "valor": 7499.00
+    },
+    {
+      "id": 3,
+      "nome": "Fone de Ouvido Bluetooth",
+      "valor": 349.99
+    },
+    {
+      "id": 4,
+      "nome": "Smartwatch com GPS",
+      "valor": 1299.50
+    },
+    {
+      "id": 5,
+      "nome": "Teclado Mecânico RGB",
+      "valor": 499.90
+    },
+    {
+      "id": 6,
+      "nome": "Mouse Gamer Sem Fio",
+      "valor": 299.00
+    },
+    {
+      "id": 7,
+      "nome": "Monitor 4K 27 polegadas",
+      "valor": 2199.90
+    },
+    {
+      "id": 8,
+      "nome": "Cadeira Gamer Ergonômica",
+      "valor": 1599.00
+    },
+    {
+      "id": 9,
+      "nome": "Caixa de Som Inteligente",
+      "valor": 449.50
+    },
+    {
+      "id": 10,
+      "nome": "Webcam Full HD",
+      "valor": 279.90
+    },
+    {
+      "id": 11,
+      "nome": "SSD 1TB NVMe",
+      "valor": 699.99
+    },
+    {
+      "id": 12,
+      "nome": "Memória RAM 16GB DDR4",
+      "valor": 389.90
+    },
+    {
+      "id": 13,
+      "nome": "Placa de Vídeo RTX 4060",
+      "valor": 3599.00
+    },
+    {
+      "id": 14,
+      "nome": "Tablet 10 polegadas",
+      "valor": 1799.00
+    },
+    {
+      "id": 15,
+      "nome": "Impressora Multifuncional a Laser",
+      "valor": 1199.90
+    },
+    {
+      "id": 16,
+      "nome": "Roteador Wi-Fi 6 Mesh",
+      "valor": 899.00
+    },
+    {
+      "id": 17,
+      "nome": "HD Externo 2TB",
+      "valor": 459.90
+    },
+    {
+      "id": 18,
+      "nome": "Carregador Portátil 20000mAh",
+      "valor": 199.99
+    },
+    {
+      "id": 19,
+      "nome": "Câmera de Segurança IP",
+      "valor": 329.50
+    },
+    {
+      "id": 20,
+      "nome": "Projetor de Vídeo 1080p",
+      "valor": 1899.00
+    },
+    {
+      "id": 21,
+      "nome": "Microfone Condensador USB",
+      "valor": 549.90
+    },
+    {
+      "id": 22,
+      "nome": "Mochila para Notebook",
+      "valor": 249.90
+    },
+    {
+      "id": 23,
+      "nome": "Filtro de Linha com 8 Tomadas",
+      "valor": 89.90
+    },
+    {
+      "id": 24,
+      "nome": "Leitor de Livros Digitais",
+      "valor": 499.00
+    },
+    {
+      "id": 25,
+      "nome": "Robô Aspirador de Pó",
+      "valor": 2399.00
+    },
+    {
+      "id": 26,
+      "nome": "Fritadeira Elétrica sem Óleo",
+      "valor": 479.90
+    },
+    {
+      "id": 27,
+      "nome": "Cafeteira Expresso Automática",
+      "valor": 999.00
+    },
+    {
+      "id": 28,
+      "nome": "Liquidificador de Alta Potência",
+      "valor": 399.90
+    },
+    {
+      "id": 29,
+      "nome": "Balança Digital de Cozinha",
+      "valor": 79.99
+    },
+    {
+      "id": 30,
+      "nome": "Lâmpada Inteligente Wi-Fi",
+      "valor": 99.90
+    }
+  ]
+}
