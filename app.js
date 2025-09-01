@@ -3,18 +3,33 @@ const app = express();
 const fs = require('fs');
 const PORT = 8081;
 
-app.get("/eventos", (req, res) => {
+app.get("/livros", (req, res) => {
     try {
-        const dados = fs.readFileSync("./db/exerc3.json", "utf-8"); //nome da constante data, do inglês, dados, substituida para sua tradução para evitar erros com a variável de data da aplicação
-        const {data} = req.query;
-        let eventos = JSON.parse(dados);
+        const data = fs.readFileSync("./db/exerc4.json", "utf-8"); //nome da constante data, do inglês, dados, substituida para sua tradução para evitar erros com a variável de data da aplicação
+        const { titulo, autor, ano } = req.query;
+        let livros = JSON.parse(data);
 
-        if (data) {
-            eventos = eventos.filter(
-                evento => evento.data === data //Comparação de strings
+        if (titulo) {
+            livros = livros.filter(
+                livro => livro.titulo.toLowerCase()
+                    .includes(titulo.toLowerCase()) //Comparação de strings
             );
         }
-        res.status(200).json(eventos);
+
+        if (autor) {
+            livros = livros.filter(
+                livro => livro.autor.toLowerCase()
+                    .includes(autor.toLowerCase()) //Comparação de strings
+            );
+        }
+
+        if (ano) {
+            livros = livros.filter(
+                livro => livro.ano == ano
+            );
+        }
+
+        res.status(200).json(livros);
 
     } catch (error) {
         res.status(500).json({ message: "Erro interno no servidor!" });
