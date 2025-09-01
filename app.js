@@ -5,9 +5,16 @@ const PORT = 8081;
 
 app.get("/usuarios", (req, res) => {
     try {
-        // Ler o arquivo JSON
         const data = fs.readFileSync("./db/exerc1.json", "utf-8");
+        const {nome} = req.query;
         let usuarios = JSON.parse(data);
+
+        if (nome) {
+            usuarios = usuarios.filter(
+                usuario => usuario.nome.toLowerCase() //para ignorar maisculas/minusculas convertemos os elementos todos para minusculos
+                .includes(nome.toLowerCase())
+            );
+        }
         res.status(200).json(usuarios);
 
     } catch (error) {
