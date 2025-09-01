@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "nomeDoEvento": "Conferência de Tecnologia",
+    "data": "2025-10-15"
+  },
+  {
+    "id": 2,
+    "nomeDoEvento": "Workshop de Inteligência Artificial",
+    "data": "2025-11-05"
+  },
+  {
+    "id": 3,
+    "nomeDoEvento": "Feira de Carreira",
+    "data": "2025-12-01"
+  },
+  {
+    "id": 4,
+    "nomeDoEvento": "Hackathon de Inovação",
+    "data": "2026-01-20"
+  },
+  {
+    "id": 5,
+    "nomeDoEvento": "Lançamento de Produto",
+    "data": "2026-02-14"
+  }
+]

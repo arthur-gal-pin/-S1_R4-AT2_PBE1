@@ -3,19 +3,18 @@ const app = express();
 const fs = require('fs');
 const PORT = 8081;
 
-app.get("/usuarios", (req, res) => {
+app.get("/eventos", (req, res) => {
     try {
-        const data = fs.readFileSync("./db/exerc1.json", "utf-8");
-        const {nome} = req.query;
-        let usuarios = JSON.parse(data);
+        const dados = fs.readFileSync("./db/exerc3.json", "utf-8"); //nome da constante data, do inglês, dados, substituida para sua tradução para evitar erros com a variável de data da aplicação
+        const {data} = req.query;
+        let eventos = JSON.parse(dados);
 
-        if (nome) {
-            usuarios = usuarios.filter(
-                usuario => usuario.nome.toLowerCase() //para ignorar maisculas/minusculas convertemos os elementos todos para minusculos
-                .includes(nome.toLowerCase())
+        if (data) {
+            eventos = eventos.filter(
+                evento => evento.data === data //Comparação de strings
             );
         }
-        res.status(200).json(usuarios);
+        res.status(200).json(eventos);
 
     } catch (error) {
         res.status(500).json({ message: "Erro interno no servidor!" });
